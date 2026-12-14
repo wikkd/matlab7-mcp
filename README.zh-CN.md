@@ -87,11 +87,15 @@ MCP客户端 ──MCP stdio──> mcp-server.js (Node, 零依赖)
    （`claude_desktop_config.json`）、Cursor（`mcp.json`）、ZCode
    （`config.json` → `mcp.servers`）以及大多数 stdio MCP 客户端通用：
    ```json
-   "matlab7": {
-     "command": "node",
-     "args": ["C:\\你的路径\\matlab7-mcp\\mcp-server.js"],
-     "env": {
-       "MATLAB7_DIR": "D:\\MATLAB7"
+   {
+     "mcpServers": {
+       "matlab7": {
+         "command": "node",
+         "args": ["C:\\你的路径\\matlab7-mcp\\mcp-server.js"],
+         "env": {
+           "MATLAB7_DIR": "D:\\MATLAB7"
+         }
+       }
      }
    }
    ```

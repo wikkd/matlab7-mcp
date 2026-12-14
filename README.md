@@ -92,11 +92,15 @@ Single tool-call latency: **0.3–0.5 s**.
    Claude Desktop (`claude_desktop_config.json`), Cursor (`mcp.json`), ZCode
    (`config.json` → `mcp.servers`), and most other stdio MCP clients:
    ```json
-   "matlab7": {
-     "command": "node",
-     "args": ["C:\\path\\to\\matlab7-mcp\\mcp-server.js"],
-     "env": {
-       "MATLAB7_DIR": "D:\\MATLAB7"
+   {
+     "mcpServers": {
+       "matlab7": {
+         "command": "node",
+         "args": ["C:\\path\\to\\matlab7-mcp\\mcp-server.js"],
+         "env": {
+           "MATLAB7_DIR": "D:\\MATLAB7"
+         }
+       }
      }
    }
    ```
